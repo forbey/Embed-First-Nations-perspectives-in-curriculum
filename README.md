@@ -1,4 +1,4 @@
-# Local testing marketplace — Collaborative Learning Story Builder
+# Local testing marketplace - Collaborative Learning Story Builder
 
 This folder provides a local marketplace and a portable ChatGPT skills-based plugin at `plugins/collaborative-learning-story`.
 
