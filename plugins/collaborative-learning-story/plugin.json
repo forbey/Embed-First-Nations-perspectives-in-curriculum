@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "collaborative-learning-story",
+  "version": "1.4.0",
+  "description": "Facilitate three-round curriculum-aligned, ecologically grounded animal stories and create four illustrated PowerPoint scenes with lecturer notes.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Collaborative Learning Story Builder",
+        "shortDescription": "Co-design educational stories with your students.",
+        "longDescription": "Use a course URL, uploaded teaching file, topic or chosen concept to guide a class through three collaborative story rounds, with place-appropriate animal characters, lecturer-authored options and a four-scene illustrated PowerPoint with native lecturer notes.",
+        "developerName": "Collaborative Learning Story Builder project",
+        "category": "Education",
+        "defaultPrompt": [
+          "Start a collaborative learning story from my course outline.",
+          "Help my class create a story about a learning concept."
+        ]
+      }
+    }
+  }
+}

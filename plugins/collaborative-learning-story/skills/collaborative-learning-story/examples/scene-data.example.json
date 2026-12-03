@@ -1,0 +1,10 @@
+{
+  "title": "Example story title",
+  "learning_focus": "SQL WHERE clauses",
+  "scenes": [
+    {"image_path": "replace-with-slide-1.png", "story": "Paste approved story scene 1 here.", "educational_connection": "Explain how the concrete first scene connects to the chosen learning construct.", "optional_question": "What information would the characters need?"},
+    {"image_path": "replace-with-slide-2.png", "story": "Paste approved story scene 2 here.", "educational_connection": "Explain how the second scene advances understanding.", "optional_question": "What do the different accounts have in common?"},
+    {"image_path": "replace-with-slide-3.png", "story": "Paste approved story scene 3 here.", "educational_connection": "Explain what the characters encounter and how it connects to the construct.", "optional_question": "Which condition would help narrow the search?"},
+    {"image_path": "replace-with-slide-4.png", "story": "Paste approved story scene 4 here.", "educational_connection": "Explain what the consequences illuminate about the construct and the wider world.", "optional_question": "How could we express the search conditions in SQL?"}
+  ]
+}
